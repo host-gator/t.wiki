@@ -1,0 +1,15 @@
+The American Host GoDaddy was charged this weekend obstruct the departure of its customers to competing services. Go Daddy has indeed faced last week in a major revolt of its customers, unhappy to see that their supplier has supported SOPA, a controversial U.S. law. Go Daddy has since reversed its position. [Godaddy email](http://www.hostgatortalk.com/forwarding-godaddy-email-to-gmail-in-3-steps.html) has received thousand of requests.
+
+Last week, a wave of confidence rose in the United States against Go Daddy. Criticized for having supported the proposed anti-piracy law SOPA (Stop Online Piracy Act), the U.S. host has faced a wave of unprecedented departure of its customers to the competition. Over 72,000 domain names have thus requested their transfer to other services, with a peak Saturday (over 21,000).
+
+During this revolt, the leading entrepreneurs, like Jimmy Wales (Wikimedia, Wikia) or Ben Huh (Cheezburger Network) also mobilized against the position of Go Daddy. After a vain attempt to explain its position, Go Daddy eventually backtrack on this subject. In a statement, the host announced to withdraw its support to the bill SOPA.
+
+Four days after the departure from Go Daddy on SOPA, all is not settled yet. Indeed, CNET was echoed addressed to the U.S. hosting charges. The latter is suspected of obstructing the process by which a customer to leave Go Daddy to a competing service. In any case the assertion Name Cheap, which was shown previously opposing the bill SOPA.
+
+"_Go Daddy seems to provide incomplete WHOIS information to [NameCheap](http://www.hostgatortalk.com/5-best-domain-name-hosting-a-complete-comparison.html), delaying the transfer process This practice. contrary to the rules of ICANN_" could be read especially on the official blog of the American host. A blockage that is nevertheless absorbed during the day, according to information provided later by Name Cheap.
+
+"_Go Daddy has confirmed that they have finally released our queries. The transfer queue is reduced and all requests should now proceed normally,_"said Name Cheap. For its part, Go Daddy had assured that no restrictions had been agreed, explaining that technical limit is not an unusual practice among registries to prevent abuse in the WHOIS.
+
+Go Daddy competitors had in any case taken advantage of this mobilization to offer coupons to encourage customers to leave. Name Cheap has set up [a special promotional offer](http://www.hostgatorpromocodez.com) with a coupon "SOPASUCKS" reducing the cost of transfer to Name Cheap and offering a dollar at the Electronic Frontier Foundation.
+
+Name Cheap previously proposed another coupon, entitled "BYEBYEGD" while Name.com had set up an offer "NODADDY". Finally, [HostGator](http://www.hostgatortalk.com/) has his proposed voucher "NOSOPA" customers ready to migrate side.
